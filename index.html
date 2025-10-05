@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personality Finder - Discover Your Type</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 Personality Finder</h1>
+            <p>Discover whether you're an introvert, extrovert, ambivert, or otrovert</p>
+        </header>
+
+        <main>
+            <!-- Welcome Screen -->
+            <section id="welcome-screen" class="screen">
+                <div class="welcome-content">
+                    <h2>Welcome to the Personality Assessment</h2>
+                    <p>This quiz will help you understand your personality type through a series of carefully crafted questions. You'll discover if you're:</p>
+                    <ul class="personality-types">
+                        <li><strong>Introvert:</strong> Energized by solitude and introspection</li>
+                        <li><strong>Extrovert:</strong> Energized by social interaction and external stimulation</li>
+                        <li><strong>Ambivert:</strong> Balanced between introversion and extroversion</li>
+                        <li><strong>Otrovert:</strong> Context-dependent social preferences</li>
+                    </ul>
+                    <button id="start-quiz-btn" class="btn btn-primary">Start Quiz</button>
+                </div>
+            </section>
+
+            <!-- Quiz Screen -->
+            <section id="quiz-screen" class="screen hidden">
+                <div class="quiz-header">
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div id="progress-fill" class="progress-fill"></div>
+                        </div>
+                        <span id="question-counter" class="question-counter">Question 1 of 20</span>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <h2 id="question-text" class="question-text"></h2>
+                    <div id="answers-container" class="answers-container">
+                        <!-- Answer options will be dynamically generated -->
+                    </div>
+                </div>
+
+                <div class="quiz-navigation">
+                    <button id="prev-btn" class="btn btn-secondary" disabled>Previous</button>
+                    <button id="next-btn" class="btn btn-primary" disabled>Next</button>
+                </div>
+            </section>
+
+            <!-- Results Screen -->
+            <section id="results-screen" class="screen hidden">
+                <div class="results-content">
+                    <h2>Your Personality Type</h2>
+                    <div id="result-card" class="result-card">
+                        <div id="personality-icon" class="personality-icon"></div>
+                        <h3 id="personality-type" class="personality-type"></h3>
+                        <p id="personality-description" class="personality-description"></p>
+                        <div id="personality-traits" class="personality-traits"></div>
+                    </div>
+                    <div class="score-breakdown">
+                        <h4>Your Scores:</h4>
+                        <div id="score-details" class="score-details"></div>
+                    </div>
+                    <button id="restart-btn" class="btn btn-primary">Take Quiz Again</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Personality Finder. Made with ❤️ for self-discovery.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
